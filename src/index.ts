@@ -28,6 +28,7 @@ async function fileExists(filePath: string): Promise<boolean> {
 export interface ArchiveSummary {
   entries: number;
   artifact: string;
+  sizeBytes?: number;
 }
 
 export abstract class ZipinfoBase {
