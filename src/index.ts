@@ -145,6 +145,4 @@ export function isStoredMethod(candidate: 'stor' | 'defS'): boolean {
   return candidate === 'stor';
 }
 
-export type { ArchiveSummary as Summary };
-
 export default ServerlessZipinfoPlugin;
