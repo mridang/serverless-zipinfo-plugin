@@ -147,7 +147,7 @@ export function describeMethod(method: Compression, verbose: boolean): string | 
   return method === 'stor' ? 'stored' : 'deflated';
 }
 
-export function isStored(candidate: 'stor' | 'defS'): boolean {
+export function isStoredMethod(candidate: 'stor' | 'defS'): boolean {
   return candidate === 'stor';
 }
 
