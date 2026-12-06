@@ -41,8 +41,6 @@ export interface ZipEntryFormatter {
   formatZipEntry(entry: AdmZip.IZipEntry): string;
 }
 
-export type Compression = 'stor' | 'defN';
-
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
