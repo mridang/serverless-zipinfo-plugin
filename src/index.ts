@@ -41,6 +41,11 @@ export interface ZipEntryFormatter {
   formatZipEntry(entry: AdmZip.IZipEntry): string;
 }
 
+export enum ZipMethod {
+  Stored = 0,
+  Deflated = 8,
+}
+
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
