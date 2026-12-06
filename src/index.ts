@@ -33,9 +33,7 @@ export interface ArchiveSummary {
 export abstract class ZipinfoBase {
   public readonly tag: string = 'zipinfo';
 
-  public label(): string {
-    return this.tag;
-  }
+  public abstract label(): string;
 }
 
 /**
