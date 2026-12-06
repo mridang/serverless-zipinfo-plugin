@@ -147,8 +147,8 @@ export function describeMethod(method: Compression, verbose: boolean): string | 
   return method === 'stor' ? 'stored' : 'deflated';
 }
 
-export function isStored(method: 'stor' | 'defS'): boolean {
-  return method === 'stor';
+export function isStored(candidate: 'stor' | 'defS'): boolean {
+  return candidate === 'stor';
 }
 
 export default ServerlessZipinfoPlugin;
