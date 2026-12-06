@@ -46,6 +46,10 @@ export enum ZipMethod {
   Deflated = 9,
 }
 
+export interface ZipPage<T> {
+  items: T[];
+}
+
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
