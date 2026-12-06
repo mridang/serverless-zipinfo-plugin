@@ -26,7 +26,7 @@ async function fileExists(filePath: string): Promise<boolean> {
 }
 
 /**
- * Serverless Framework plugin that prints the entries of the packaged archive once packaging finishes.
+ * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
  * // serverless.yml
  * plugins:
