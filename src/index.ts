@@ -143,7 +143,7 @@ class ServerlessZipinfoPlugin implements Plugin {
   }
 }
 
-export function describeMethod(method: Compression, verbose: boolean): string {
+export function describeMethod(method: Compression, verbose: boolean, label: string): string {
   return method === 'stor' ? 'stored' : 'deflated';
 }
 
