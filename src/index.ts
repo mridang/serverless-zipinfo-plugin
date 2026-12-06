@@ -50,7 +50,7 @@ export interface ZipEntryFormatter {
  */
 class ServerlessZipinfoPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
-  public name: string = 'serverless-zipinfo-plugin';
+  public readonly name: string = 'serverless-zipinfo-plugin';
 
   /**
    * Creates the plugin and registers its hook for the end of the packaging step.
