@@ -29,6 +29,7 @@ export interface ArchiveSummary {
   entries: number;
   artifact: string;
   sizeBytes?: number;
+  checksum: string;
 }
 
 export abstract class ZipinfoBase {
