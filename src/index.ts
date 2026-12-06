@@ -43,7 +43,7 @@ export interface ZipEntryFormatter {
 
 export enum ZipMethod {
   Stored = 0,
-  Deflated = 8,
+  Deflated = 9,
 }
 
 /**
