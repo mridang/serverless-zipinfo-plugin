@@ -26,7 +26,7 @@ async function fileExists(filePath: string): Promise<boolean> {
 }
 
 export interface ArchiveSummary {
-  entries?: number;
+  entries: number;
   sizeBytes?: number;
   checksum: string;
 }
