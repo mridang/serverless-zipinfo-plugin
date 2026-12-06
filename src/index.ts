@@ -77,7 +77,7 @@ class ServerlessZipinfoPlugin implements Plugin {
    * @example
    * await plugin.hooks['after:package:finalize']();
    */
-  private async printArchiveInfo(): Promise<void> {
+  public async printArchiveInfo(): Promise<void> {
     // The Serverless typings leave the package block untyped, so the artifact path is typed once here.
     const declared = (this.serverless.service.package as { artifact?: string })
       .artifact;
