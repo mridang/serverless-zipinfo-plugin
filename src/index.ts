@@ -36,6 +36,10 @@ export abstract class ZipinfoBase {
   public abstract label(): string;
 }
 
+export interface ZipEntryFormatter {
+  formatZipEntry(entry: AdmZip.IZipEntry): string;
+}
+
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
