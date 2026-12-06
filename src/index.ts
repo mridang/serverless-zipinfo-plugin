@@ -30,7 +30,7 @@ export interface ArchiveSummary {
   artifact: string;
 }
 
-export class ZipinfoBase {
+export abstract class ZipinfoBase {
   public readonly tag: string = 'zipinfo';
 
   public label(): string {
