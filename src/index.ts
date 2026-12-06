@@ -45,7 +45,7 @@ export class ZipinfoBase {
  * plugins:
  *   - serverless-zipinfo-plugin
  */
-class ServerlessZipinfoPlugin implements Plugin {
+class ServerlessZipinfoPlugin extends ZipinfoBase implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-zipinfo-plugin';
 
@@ -62,6 +62,7 @@ class ServerlessZipinfoPlugin implements Plugin {
     _options: Serverless.Options,
     private readonly logging: Plugin.Logging,
   ) {
+    super();
     this.hooks = {
       'after:package:finalize': this.printArchiveInfo.bind(this),
     };
