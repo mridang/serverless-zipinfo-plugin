@@ -30,6 +30,14 @@ export interface ArchiveSummary {
   artifact: string;
 }
 
+export class ZipinfoBase {
+  public readonly tag: string = 'zipinfo';
+
+  public label(): string {
+    return this.tag;
+  }
+}
+
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
