@@ -28,7 +28,7 @@ async function fileExists(filePath: string): Promise<boolean> {
 export interface ArchiveSummary {
   entries: number;
   sizeBytes?: number;
-  checksum: 'sha256' | 'md5';
+  checksum: string;
 }
 
 export abstract class ZipinfoBase {
