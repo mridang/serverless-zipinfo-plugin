@@ -25,6 +25,11 @@ async function fileExists(filePath: string): Promise<boolean> {
   }
 }
 
+export interface ArchiveSummary {
+  entries: number;
+  artifact: string;
+}
+
 /**
  * Serverless Framework plugin that prints the entries of the packaged archive after packaging.
  * @example
