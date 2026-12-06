@@ -122,7 +122,7 @@ class ServerlessZipinfoPlugin implements Plugin {
    * @example
    * const line = plugin.formatZipEntry(new AdmZip(artifact).getEntries()[0]);
    */
-  formatZipEntry(entry: AdmZip.IZipEntry): string {
+  static formatZipEntry(entry: AdmZip.IZipEntry): string {
     const mode = Math.trunc(entry.header.attr / 2 ** 16);
     const size = filesize(entry.header.size);
     const compressedSize = filesize(entry.header.compressedSize);
