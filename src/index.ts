@@ -46,7 +46,7 @@ export enum ZipMethod {
   Deflated = 9,
 }
 
-export interface ZipPage<T, U = string> {
+export interface ZipPage<T, U> {
   items: T[];
   cursor?: U;
 }
