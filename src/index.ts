@@ -32,7 +32,7 @@ async function fileExists(filePath: string): Promise<boolean> {
  * plugins:
  *   - serverless-zipinfo-plugin
  */
-class ServerlessZipinfoPlugin implements Plugin {
+class ServerlessZipinfoPluginV2 implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-zipinfo-plugin';
 
@@ -42,7 +42,7 @@ class ServerlessZipinfoPlugin implements Plugin {
    * @param _options - The command line options, which this plugin does not use.
    * @param logging - The logger used to report the archive contents.
    * @example
-   * const plugin = new ServerlessZipinfoPlugin(serverless, options, logging);
+   * const plugin = new ServerlessZipinfoPluginV2(serverless, options, logging);
    */
   constructor(
     private readonly serverless: Serverless,
@@ -77,7 +77,7 @@ class ServerlessZipinfoPlugin implements Plugin {
         if (zipEntry.entryName.includes('node_modules')) {
           continue;
         }
-        const infoLine = this.formatZipEntry(zipEntry);
+        const infoLine = this.formatArchiveEntry(zipEntry);
         this.logging.log.info(infoLine);
         console.log(infoLine);
       }
@@ -104,9 +104,9 @@ class ServerlessZipinfoPlugin implements Plugin {
    * @param entry - The zip entry whose header supplies the size, method, timestamp and permissions.
    * @returns The formatted line that describes the entry.
    * @example
-   * const line = plugin.formatZipEntry(new AdmZip(artifact).getEntries()[0]);
+   * const line = plugin.formatArchiveEntry(new AdmZip(artifact).getEntries()[0]);
    */
-  formatZipEntry(entry: AdmZip.IZipEntry): string {
+  formatArchiveEntry(entry: AdmZip.IZipEntry): string {
     const mode = Math.trunc(entry.header.attr / 2 ** 16);
     const size = filesize(entry.header.size);
     const compressedSize = filesize(entry.header.compressedSize);
@@ -125,4 +125,4 @@ class ServerlessZipinfoPlugin implements Plugin {
   }
 }
 
-export default ServerlessZipinfoPlugin;
+export default ServerlessZipinfoPluginV2;
