@@ -86,6 +86,6 @@
   },
   "overrides": {
     "@eslint/core": "1.2.1",
-    "minimatch@>=9": "11.0.8"
+    "minimatch@>=9": "11.0.10"
   }
 }
